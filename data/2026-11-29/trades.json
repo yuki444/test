@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ac98fecc-2d67-44c2-9c8f-ed962360d7e0",
+    "code": "4502",
+    "name": "武田薬品工業",
+    "type": "sell",
+    "shares": 78,
+    "price": 7341.0,
+    "date": "2026-11-29",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": 55770.0,
+    "pnlPct": 10.79
+  },
+  {
+    "id": "6dc547f4-e9b0-418a-a25b-f1707bbd2a26",
+    "code": "7267",
+    "name": "本田技研工業",
+    "type": "sell",
+    "shares": 293,
+    "price": 1776.0,
+    "date": "2026-11-29",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": 879.0,
+    "pnlPct": 0.17
+  },
+  {
+    "id": "113b3a1d-e57c-48fe-9d07-44e828ad8358",
+    "code": "9432",
+    "name": "日本電信電話",
+    "type": "sell",
+    "shares": 3003,
+    "price": 168.7,
+    "date": "2026-11-29",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": -13814.0,
+    "pnlPct": -2.65
+  },
+  {
+    "id": "07d77ed3-b0d6-4e0d-81a6-953dbfd103ff",
+    "code": "4661",
+    "name": "オリエンタルランド",
+    "type": "sell",
+    "shares": 152,
+    "price": 3835.0,
+    "date": "2026-11-29",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": 65664.0,
+    "pnlPct": 12.69
+  },
+  {
+    "id": "3ce27add-66e5-419a-91ca-11d3072cdd13",
+    "code": "7203",
+    "name": "トヨタ自動車",
+    "type": "sell",
+    "shares": 169,
+    "price": 3384.0,
+    "date": "2026-11-29",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": 54080.0,
+    "pnlPct": 10.44
+  },
+  {
+    "id": "026ceff3-f5bc-4f37-a8e7-c986f4e12241",
+    "code": "4502",
+    "name": "武田薬品工業",
+    "type": "buy",
+    "shares": 75,
+    "price": 7341.0,
+    "date": "2026-11-29",
+    "reason": "スコア210.0pt でTOP10入り、均等配分551,103円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  },
+  {
+    "id": "b07d86e5-ba4c-42c8-b7ed-6b22215bcfde",
+    "code": "7203",
+    "name": "トヨタ自動車",
+    "type": "buy",
+    "shares": 162,
+    "price": 3384.0,
+    "date": "2026-11-29",
+    "reason": "スコア203.7pt でTOP10入り、均等配分551,103円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  },
+  {
+    "id": "18f5a37f-32fd-4475-8c89-7452915c89a4",
+    "code": "6758",
+    "name": "ソニーグループ",
+    "type": "buy",
+    "shares": 124,
+    "price": 4413.0,
+    "date": "2026-11-29",
+    "reason": "スコア187.6pt でTOP10入り、均等配分551,103円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  },
+  {
+    "id": "8113b0ce-b1e9-46a9-8ea8-6e5c7df08eb4",
+    "code": "7267",
+    "name": "本田技研工業",
+    "type": "buy",
+    "shares": 310,
+    "price": 1776.0,
+    "date": "2026-11-29",
+    "reason": "スコア178.5pt でTOP10入り、均等配分551,103円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  },
+  {
+    "id": "78e9cc0f-191d-450b-973c-d24a93fcd20b",
+    "code": "9983",
+    "name": "ファーストリテイリング",
+    "type": "buy",
+    "shares": 6,
+    "price": 85330.0,
+    "date": "2026-11-29",
+    "reason": "スコア176.1pt でTOP10入り、均等配分551,103円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  }
+]
