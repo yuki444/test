@@ -18,7 +18,7 @@
 | retireAge | 55 | 早期退職 |
 | retireAgeSpouse | 50 | 配偶者退職年齢 |
 | salaryGrowth | 5.0 | 昇給率5% |
-| selfIncomeCap | 13,000,000 | 年収上限1300万 |
+| selfIncomeCap | 18,000,000 | 年収上限1800万（2026年6月昇格後：1500万+ボーナス200万に対応） |
 | inflation | 1.5 | |
 | endAge | ユーザー設定値を保持 | 100（強制変更禁止） |
 | investReturn | ユーザー設定値を保持 | 強制変更禁止 |

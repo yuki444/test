@@ -1251,8 +1251,8 @@ const DEFAULTS = {
     {id:3,name:'第1子', role:'child', age:5, birthdate:'2021-01-01',gender:'male'},
     {id:4,name:'第2子', role:'child', age:1, birthdate:'2025-01-01',gender:'female'}
   ],
-  settings:{retireAge:55,retireAgeSpouse:50,endAge:90,investReturn:4.0,inflation:1.5,salaryGrowth:5.0,retireExpenseRatio:1.1,selfIncomeCap:13000000},
-  // 手取り推計: 本人1100万gross→月85万（2026年以降昇給見込）, 配偶者500万gross→月32.5万
+  settings:{retireAge:55,retireAgeSpouse:50,endAge:90,investReturn:4.0,inflation:1.5,salaryGrowth:5.0,retireExpenseRatio:1.1,selfIncomeCap:18000000},
+  // 手取り推計: 2026年6月昇格→年収1500万+ボーナス200万、配偶者500万gross→月32.5万
   income:{self:850000,spouse:325000,side:16200,investment:0,bonusSelf:1000000,bonusSpouse:0},
   // ↑ side:16200 = ACN ESPP 15%割引ベネフィット（月9.17万積立×15%割引 差額1.62万/月）
   // housing=固定資産税・管理費・修繕（住宅ローンは別途 debts.mortgageMonthly で管理）
@@ -5067,13 +5067,13 @@ function checkURLSync(){
 // ============================================================
 function applyMigrations(d){
   // フィールド補完（マージ後に欠けているキーを安全に埋める）
-  d.settings=Object.assign({retireAge:55,retireAgeSpouse:50,endAge:90,investReturn:4.0,inflation:1.5,salaryGrowth:5.0,selfIncomeCap:13000000},d.settings);
+  d.settings=Object.assign({retireAge:55,retireAgeSpouse:50,endAge:90,investReturn:4.0,inflation:1.5,salaryGrowth:5.0,selfIncomeCap:18000000},d.settings);
   d.debts=Object.assign({mortgage:0,mortgageMonthly:0,car:0,education:0,consumer:0,other:0},d.debts);
   d.savings=Object.assign({invest:200000,deposit:100000,pensionSelf:170000,pensionSpouse:110000},d.savings);
   // v3: 昇給率5%・配偶者退職50歳・昇給上限1300万・配偶者年金11万 を強制反映
   d.settings.salaryGrowth=5.0;
   d.settings.retireAgeSpouse=50;
-  d.settings.selfIncomeCap=13000000;
+  d.settings.selfIncomeCap=18000000;
   d.savings.pensionSpouse=110000;
   // v4: 老人ホーム月額 50万→70万・期間15→26年 + 葬儀費追加（重複防止あり）
   d.plans.forEach(p=>{
