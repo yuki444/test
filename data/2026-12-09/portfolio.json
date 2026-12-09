@@ -1,0 +1,167 @@
+{
+  "cash": 2690.5999999996275,
+  "positions": [
+    {
+      "id": "f9707151-33bb-4ee0-b973-228df4e36f42",
+      "code": "6902",
+      "name": "デンソー",
+      "shares": 176,
+      "buyPrice": 1900.0,
+      "buyDate": "2026-11-22",
+      "currentPrice": 1961.5,
+      "peakPrice": 1978.5,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "88aa6fac-845a-4482-91f8-db5d906af546",
+      "code": "4901",
+      "name": "富士フイルムホールディングス",
+      "shares": 90,
+      "buyPrice": 3699.0,
+      "buyDate": "2026-11-22",
+      "currentPrice": 3894.0,
+      "peakPrice": 3942.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "7cbe7bc1-963e-4d7b-a3e1-3fb7b5c7391b",
+      "code": "4568",
+      "name": "第一三共",
+      "shares": 111,
+      "buyPrice": 2872.0,
+      "buyDate": "2026-11-28",
+      "currentPrice": 3030.0,
+      "peakPrice": 3030.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "cf1b62e2-f2cf-4d2d-9712-fbc9d1aae6a0",
+      "code": "4502",
+      "name": "武田薬品工業",
+      "shares": 75,
+      "buyPrice": 7341.0,
+      "buyDate": "2026-11-29",
+      "currentPrice": 7224.0,
+      "peakPrice": 7413.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "ef6ef7cd-68e0-4de2-b04b-f639a9687a67",
+      "code": "7203",
+      "name": "トヨタ自動車",
+      "shares": 162,
+      "buyPrice": 3384.0,
+      "buyDate": "2026-11-29",
+      "currentPrice": 3368.0,
+      "peakPrice": 3500.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "20a17572-116c-441c-a621-f85365d01a4d",
+      "code": "6758",
+      "name": "ソニーグループ",
+      "shares": 124,
+      "buyPrice": 4413.0,
+      "buyDate": "2026-11-29",
+      "currentPrice": 4200.0,
+      "peakPrice": 4515.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "80088020-38bc-4e9d-9872-67c6d7d7d9f2",
+      "code": "7267",
+      "name": "本田技研工業",
+      "shares": 310,
+      "buyPrice": 1776.0,
+      "buyDate": "2026-11-29",
+      "currentPrice": 1843.0,
+      "peakPrice": 1880.5,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "9787abdf-2fd9-4014-9149-82f00d710c56",
+      "code": "5108",
+      "name": "ブリヂストン",
+      "shares": 122,
+      "buyPrice": 4358.0,
+      "buyDate": "2026-12-08",
+      "currentPrice": 4350.0,
+      "peakPrice": 4358.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "a8a81da1-4cb2-4da9-ad2c-28fed35cc2b3",
+      "code": "3382",
+      "name": "セブン&アイ・ホールディングス",
+      "shares": 241,
+      "buyPrice": 2200.0,
+      "buyDate": "2026-12-08",
+      "currentPrice": 2210.0,
+      "peakPrice": 2210.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "e999cd8f-8693-4539-a9a2-1475b058466c",
+      "code": "8316",
+      "name": "三井住友フィナンシャルグループ",
+      "shares": 171,
+      "buyPrice": 3111.0,
+      "buyDate": "2026-12-08",
+      "currentPrice": 3041.0,
+      "peakPrice": 3111.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    }
+  ],
+  "date": "2026-12-09",
+  "totalValue": 4797572.0
+}
