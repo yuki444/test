@@ -1,0 +1,1547 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T17:55:20.183101",
+  "weights": {
+    "technical": 0.99,
+    "fundamental": 1.78,
+    "momentum": 0.49,
+    "news": 1.1,
+    "last_updated": "2026-12-14",
+    "update_reason": "先週TOP10推奨銘柄群の週次リターンとの相関に基づき自動調整。\ntechnical: 相関係数 -0.04 → 重み 1.01 → 0.99（引き下げ, Δ-0.02）\nfundamental: 相関係数 -0.08 → 重み 1.81 → 1.78（引き下げ, Δ-0.03）\nmomentum: 相関係数 -0.03 → 重み 0.50 → 0.49（引き下げ, Δ-0.01）\nnews: 相関係数 -0.12 → 重み 1.15 → 1.10（引き下げ, Δ-0.05）"
+  },
+  "scores": [
+    {
+      "code": "6758",
+      "name": "ソニーグループ",
+      "totalScore": 79.5,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 47.7 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 77円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 40日前",
+          "EPS 予想比 +23% 上振れ ✓",
+          "営業利益 6451億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 47.675642659763746,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 47.7 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 77円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 40日前 / EPS 予想比 +23% 上振れ ✓ / 営業利益 6451億円"
+    },
+    {
+      "code": "6367",
+      "name": "ダイキン工業",
+      "totalScore": 79.5,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 49.9 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 332円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 40日前",
+          "EPS 予想比 +13% 上振れ ✓",
+          "営業利益 1402億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 49.87705516202826,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 49.9 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 332円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 40日前 / EPS 予想比 +13% 上振れ ✓ / 営業利益 1402億円"
+    },
+    {
+      "code": "8035",
+      "name": "東京エレクトロン",
+      "totalScore": 79.5,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 41.2 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 94円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 47日前",
+          "EPS 予想比 +10% 上振れ ✓",
+          "営業利益 2954億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 41.15291988714472,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 41.2 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 94円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 47日前 / EPS 予想比 +10% 上振れ ✓ / 営業利益 2954億円"
+    },
+    {
+      "code": "9983",
+      "name": "ファーストリテイリング",
+      "totalScore": 79.5,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 44.4 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 379円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 68日前",
+          "EPS 予想比 +37% 上振れ ✓",
+          "営業利益 2139億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 44.379131643671094,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 44.4 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 379円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 68日前 / EPS 予想比 +37% 上振れ ✓ / 営業利益 2139億円"
+    },
+    {
+      "code": "6954",
+      "name": "ファナック",
+      "totalScore": 79.5,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 50.3 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 66円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 53日前",
+          "EPS 予想比 +23% 上振れ ✓",
+          "営業利益 632億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 50.29882181120999,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 50.3 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 66円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 53日前 / EPS 予想比 +23% 上振れ ✓ / 営業利益 632億円"
+    },
+    {
+      "code": "6503",
+      "name": "三菱電機",
+      "totalScore": 79.5,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 48.9 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 91円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 46日前",
+          "EPS 予想比 +45% 上振れ ✓",
+          "営業利益 1383億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 48.94228713739968,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 48.9 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 91円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 46日前 / EPS 予想比 +45% 上振れ ✓ / 営業利益 1383億円"
+    },
+    {
+      "code": "2802",
+      "name": "味の素",
+      "totalScore": 79.5,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 43.7 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 39円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 36日前",
+          "EPS 予想比 +38% 上振れ ✓",
+          "営業利益 445億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 43.680797997641456,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 43.7 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 39円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 36日前 / EPS 予想比 +38% 上振れ ✓ / 営業利益 445億円"
+    },
+    {
+      "code": "6861",
+      "name": "キーエンス",
+      "totalScore": 65.2,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 47.5 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 132円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 17,
+        "max": 45,
+        "details": [
+          "直近決算 47日前",
+          "EPS 予想比 +3%",
+          "営業利益 2212億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 18.7
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 47.47391808773039,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 47.5 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 132円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 17/45pt (重み1.10)] 直近決算 47日前 / EPS 予想比 +3% / 営業利益 2212億円"
+    },
+    {
+      "code": "6098",
+      "name": "リクルートホールディングス",
+      "totalScore": 65.2,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 44.1 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 151円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 17,
+        "max": 45,
+        "details": [
+          "直近決算 34日前",
+          "EPS 予想比 +7%",
+          "営業利益 2583億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 18.7
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 44.055665827212565,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 44.1 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 151円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 17/45pt (重み1.10)] 直近決算 34日前 / EPS 予想比 +7% / 営業利益 2583億円"
+    },
+    {
+      "code": "4063",
+      "name": "信越化学工業",
+      "totalScore": 65.2,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 40.8 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 85円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 17,
+        "max": 45,
+        "details": [
+          "直近決算 49日前",
+          "EPS 予想比 +7%",
+          "営業利益 2121億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 18.7
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 40.7924541659553,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 40.8 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 85円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 17/45pt (重み1.10)] 直近決算 49日前 / EPS 予想比 +7% / 営業利益 2121億円"
+    },
+    {
+      "code": "4519",
+      "name": "中外製薬",
+      "totalScore": 65.2,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 52.6 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 87円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 17,
+        "max": 45,
+        "details": [
+          "直近決算 49日前",
+          "EPS 予想比 +9%",
+          "営業利益 2029億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 18.7
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 52.57148516886625,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 52.6 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 87円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 17/45pt (重み1.10)] 直近決算 49日前 / EPS 予想比 +9% / 営業利益 2029億円"
+    },
+    {
+      "code": "4661",
+      "name": "オリエンタルランド",
+      "totalScore": 65.2,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 46.4 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 13円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 17,
+        "max": 45,
+        "details": [
+          "直近決算 47日前",
+          "EPS 予想比 +3%",
+          "営業利益 308億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 18.7
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 46.361830488193156,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 46.4 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 13円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 17/45pt (重み1.10)] 直近決算 47日前 / EPS 予想比 +3% / 営業利益 308億円"
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "totalScore": 63.0,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 37.6 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 8円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 15,
+        "max": 45,
+        "details": [
+          "決算開示 27日前",
+          "営業利益 3134億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 16.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 37.62208093631093,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 37.6 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 8円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 15/45pt (重み1.10)] 決算開示 27日前 / 営業利益 3134億円"
+    },
+    {
+      "code": "7203",
+      "name": "トヨタ自動車",
+      "totalScore": 59.7,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 65円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 41日前",
+          "EPS 予想比 +16% 上振れ ✓",
+          "営業利益 11277億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 58.56031601286244,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 65円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 41日前 / EPS 予想比 +16% 上振れ ✓ / 営業利益 11277億円"
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "totalScore": 59.7,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 36.2 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 73円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 12,
+        "max": 45,
+        "details": [
+          "直近決算 32日前",
+          "EPS 予想比 +9%"
+        ],
+        "weight": 1.1,
+        "weightedScore": 13.2
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 36.229344294187534,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 36.2 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 73円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 12/45pt (重み1.10)] 直近決算 32日前 / EPS 予想比 +9%"
+    },
+    {
+      "code": "4568",
+      "name": "第一三共",
+      "totalScore": 59.7,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 46円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 46日前",
+          "EPS 予想比 +27% 上振れ ✓",
+          "営業利益 1087億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 57.89878828700182,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 46円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 46日前 / EPS 予想比 +27% 上振れ ✓ / 営業利益 1087億円"
+    },
+    {
+      "code": "8316",
+      "name": "三井住友フィナンシャルグループ",
+      "totalScore": 59.7,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 37.0 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 66円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 12,
+        "max": 45,
+        "details": [
+          "直近決算 33日前",
+          "EPS 予想比 +4%"
+        ],
+        "weight": 1.1,
+        "weightedScore": 13.2
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 36.97773150890126,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 37.0 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 66円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 12/45pt (重み1.10)] 直近決算 33日前 / EPS 予想比 +4%"
+    },
+    {
+      "code": "5108",
+      "name": "ブリヂストン",
+      "totalScore": 59.7,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 91円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 33日前",
+          "EPS 予想比 +15% 上振れ ✓",
+          "営業利益 1544億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 57.735688424398994,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 91円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 33日前 / EPS 予想比 +15% 上振れ ✓ / 営業利益 1544億円"
+    },
+    {
+      "code": "4901",
+      "name": "富士フイルムホールディングス",
+      "totalScore": 59.7,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 57円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 36日前",
+          "EPS 予想比 +17% 上振れ ✓",
+          "営業利益 900億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 65.99164404352327,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 57円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 36日前 / EPS 予想比 +17% 上振れ ✓ / 営業利益 900億円"
+    },
+    {
+      "code": "4502",
+      "name": "武田薬品工業",
+      "totalScore": 59.7,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 155円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 30,
+        "max": 45,
+        "details": [
+          "直近決算 48日前",
+          "EPS 予想比 +14% 上振れ ✓",
+          "営業利益 2851億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 33.0
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 59.374267107177644,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 155円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 30/45pt (重み1.10)] 直近決算 48日前 / EPS 予想比 +14% 上振れ ✓ / 営業利益 2851億円"
+    },
+    {
+      "code": "7974",
+      "name": "任天堂",
+      "totalScore": 52.0,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 47.1 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 64円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 5,
+        "max": 45,
+        "details": [
+          "直近決算 41日前",
+          "営業利益 739億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 5.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 47.14531799369183,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 47.1 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 64円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 5/45pt (重み1.10)] 直近決算 41日前 / 営業利益 739億円"
+    },
+    {
+      "code": "9433",
+      "name": "KDDI",
+      "totalScore": 52.0,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 50.6 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 45円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 5,
+        "max": 45,
+        "details": [
+          "直近決算 39日前",
+          "EPS 予想比 -11% 下振れ ✗",
+          "営業利益 2334億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 5.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 50.63606573079784,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 50.6 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 45円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 5/45pt (重み1.10)] 直近決算 39日前 / EPS 予想比 -11% 下振れ ✗ / 営業利益 2334億円"
+    },
+    {
+      "code": "6981",
+      "name": "村田製作所",
+      "totalScore": 52.0,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 46.0 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 58円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 5,
+        "max": 45,
+        "details": [
+          "直近決算 46日前",
+          "営業利益 1475億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 5.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 45.9667473519061,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 46.0 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 58円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 5/45pt (重み1.10)] 直近決算 46日前 / 営業利益 1475億円"
+    },
+    {
+      "code": "3382",
+      "name": "セブン&アイ・ホールディングス",
+      "totalScore": 52.0,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 54.1 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 28円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 5,
+        "max": 45,
+        "details": [
+          "直近決算 68日前",
+          "営業利益 1272億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 5.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 54.08809759184632,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 54.1 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 28円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 5/45pt (重み1.10)] 直近決算 68日前 / 営業利益 1272億円"
+    },
+    {
+      "code": "4543",
+      "name": "テルモ",
+      "totalScore": 47.3,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 52.3 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 0,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "EPS -11円 ✗ 赤字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 0.0
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 25,
+        "max": 45,
+        "details": [
+          "直近決算 33日前",
+          "EPS 予想比 +21% 上振れ ✓"
+        ],
+        "weight": 1.1,
+        "weightedScore": 27.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 52.32840791814258,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 52.3 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 0/75pt (重み1.78)] PBR nan倍 / EPS -11円 ✗ 赤字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 25/45pt (重み1.10)] 直近決算 33日前 / EPS 予想比 +21% 上振れ ✓"
+    },
+    {
+      "code": "7741",
+      "name": "HOYA",
+      "totalScore": 45.4,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 212円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 17,
+        "max": 45,
+        "details": [
+          "直近決算 46日前",
+          "EPS 予想比 +4%",
+          "営業利益 642億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 18.7
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 55.286431655552676,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 212円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 17/45pt (重み1.10)] 直近決算 46日前 / EPS 予想比 +4% / 営業利益 642億円"
+    },
+    {
+      "code": "9432",
+      "name": "日本電信電話",
+      "totalScore": 32.2,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 3円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 5,
+        "max": 45,
+        "details": [
+          "直近決算 42日前",
+          "EPS 予想比 -16% 下振れ ✗",
+          "営業利益 4051億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 5.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 64.00574666368436,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 3円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 5/45pt (重み1.10)] 直近決算 42日前 / EPS 予想比 -16% 下振れ ✗ / 営業利益 4051億円"
+    },
+    {
+      "code": "7267",
+      "name": "本田技研工業",
+      "totalScore": 32.2,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 17円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 5,
+        "max": 45,
+        "details": [
+          "直近決算 35日前",
+          "EPS 予想比 -66% 下振れ ✗",
+          "営業利益 1180億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 5.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 56.6726343890536,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 17円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 5/45pt (重み1.10)] 直近決算 35日前 / EPS 予想比 -66% 下振れ ✗ / 営業利益 1180億円"
+    },
+    {
+      "code": "6902",
+      "name": "デンソー",
+      "totalScore": 32.2,
+      "technical": {
+        "score": 0,
+        "max": 90,
+        "details": [],
+        "weight": 0.99,
+        "weightedScore": 0.0
+      },
+      "fundamental": {
+        "score": 15,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "PER nan倍 ✗ 割高",
+          "EPS 21円 ✓ 黒字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 26.7
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 5,
+        "max": 45,
+        "details": [
+          "直近決算 48日前",
+          "EPS 予想比 -28% 下振れ ✗",
+          "営業利益 860億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 5.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 62.5926964231865,
+      "reasoning": "[ファンダメンタル 15/75pt (重み1.78)] PBR nan倍 / PER nan倍 ✗ 割高 / EPS 21円 ✓ 黒字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 5/45pt (重み1.10)] 直近決算 48日前 / EPS 予想比 -28% 下振れ ✗ / 営業利益 860億円"
+    },
+    {
+      "code": "9984",
+      "name": "ソフトバンクグループ",
+      "totalScore": 25.3,
+      "technical": {
+        "score": 20,
+        "max": 90,
+        "details": [
+          "RSI 49.4 ✓ 売られすぎからの回復ゾーン"
+        ],
+        "weight": 0.99,
+        "weightedScore": 19.8
+      },
+      "fundamental": {
+        "score": 0,
+        "max": 75,
+        "details": [
+          "PBR nan倍",
+          "EPS -197円 ✗ 赤字",
+          "無配当"
+        ],
+        "weight": 1.78,
+        "weightedScore": 0.0
+      },
+      "momentum": {
+        "score": 0,
+        "max": 45,
+        "details": [
+          "5日リターン nan%",
+          "20日リターン nan%"
+        ],
+        "weight": 0.49,
+        "weightedScore": 0.0
+      },
+      "news": {
+        "score": 5,
+        "max": 45,
+        "details": [
+          "直近決算 36日前",
+          "EPS 予想比 -2031% 下振れ ✗",
+          "営業利益 616億円"
+        ],
+        "weight": 1.1,
+        "weightedScore": 5.5
+      },
+      "currentPrice": NaN,
+      "priceChange": NaN,
+      "priceChangePct": NaN,
+      "rsi": 49.43697726929064,
+      "reasoning": "[テクニカル 20/90pt (重み0.99)] RSI 49.4 ✓ 売られすぎからの回復ゾーン\n[ファンダメンタル 0/75pt (重み1.78)] PBR nan倍 / EPS -197円 ✗ 赤字 / 無配当\n[モメンタム 0/45pt (重み0.49)] 5日リターン nan% / 20日リターン nan%\n[ニュース 5/45pt (重み1.10)] 直近決算 36日前 / EPS 予想比 -2031% 下振れ ✗ / 営業利益 616億円"
+    }
+  ]
+}
