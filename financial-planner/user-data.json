@@ -276,15 +276,15 @@
       "name": "iシェアーズ・コア日経225 (1329)",
       "category": "stocks",
       "shares": 30,
-      "value": 192295,
-      "cost": 192295
+      "value": 188880,
+      "cost": 192180
     },
     {
       "account": "楽天証券（国内）",
       "name": "NFJ-REITインデックス (1343)",
       "category": "stocks",
       "shares": 100,
-      "value": 190950,
+      "value": 183600,
       "cost": 178950,
       "annualDividend": 9220
     },
@@ -293,7 +293,7 @@
       "name": "INPEX (1605)",
       "category": "stocks",
       "shares": 100,
-      "value": 370700,
+      "value": 325200,
       "cost": 190000,
       "annualDividend": 10800
     },
@@ -302,7 +302,7 @@
       "name": "パーソルHD (2181)",
       "category": "stocks",
       "shares": 300,
-      "value": 70320,
+      "value": 81930,
       "cost": 72069,
       "annualDividend": 3900
     },
@@ -311,7 +311,7 @@
       "name": "アサヒグループHD (2502)",
       "category": "stocks",
       "shares": 100,
-      "value": 149000,
+      "value": 179150,
       "cost": 165600,
       "annualDividend": 5200
     },
@@ -320,7 +320,7 @@
       "name": "キリンHD (2503)",
       "category": "stocks",
       "shares": 100,
-      "value": 263750,
+      "value": 303100,
       "cost": 234800,
       "annualDividend": 7600
     },
@@ -329,7 +329,7 @@
       "name": "くら寿司 (2695)",
       "category": "stocks",
       "shares": 200,
-      "value": 309200,
+      "value": 327600,
       "cost": 315400,
       "annualDividend": 3000
     },
@@ -338,7 +338,7 @@
       "name": "メタプラネット (3350)",
       "category": "stocks",
       "shares": 300,
-      "value": 76200,
+      "value": 40800,
       "cost": 90699
     },
     {
@@ -346,7 +346,7 @@
       "name": "稲葉製作所 (3421)",
       "category": "stocks",
       "shares": 300,
-      "value": 508200,
+      "value": 439500,
       "cost": 532434,
       "annualDividend": 13200
     },
@@ -355,7 +355,7 @@
       "name": "チェンジHD (3962)",
       "category": "stocks",
       "shares": 100,
-      "value": 91600,
+      "value": 69100,
       "cost": 233775,
       "annualDividend": 2600
     },
@@ -364,7 +364,7 @@
       "name": "三菱ケミカル (4188)",
       "category": "stocks",
       "shares": 100,
-      "value": 109900,
+      "value": 105650,
       "cost": 79970,
       "annualDividend": 3200
     },
@@ -372,26 +372,17 @@
       "account": "楽天証券（国内）",
       "name": "花王 (4452)",
       "category": "stocks",
-      "shares": 100,
+      "shares": 200,
       "value": 600000,
-      "cost": 735535,
+      "cost": 735534,
       "annualDividend": 11700
-    },
-    {
-      "account": "楽天証券（国内）",
-      "name": "武田薬品 (4502)",
-      "category": "stocks",
-      "shares": 100,
-      "value": 474800,
-      "cost": 409275,
-      "annualDividend": 20400
     },
     {
       "account": "楽天証券（国内）",
       "name": "アジアパイルHD (5288)",
       "category": "stocks",
       "shares": 100,
-      "value": 154000,
+      "value": 156000,
       "cost": 87000,
       "annualDividend": 7000
     },
@@ -400,7 +391,7 @@
       "name": "京セラ (6971)",
       "category": "stocks",
       "shares": 100,
-      "value": 381300,
+      "value": 298650,
       "cost": 186705,
       "annualDividend": 5600
     },
@@ -409,7 +400,7 @@
       "name": "トヨタ自動車 (7203)",
       "category": "stocks",
       "shares": 100,
-      "value": 288100,
+      "value": 331400,
       "cost": 253375,
       "annualDividend": 10000
     },
@@ -418,7 +409,7 @@
       "name": "本田技研工業① (7267)",
       "category": "stocks",
       "shares": 100,
-      "value": 149650,
+      "value": 178300,
       "cost": 143315,
       "annualDividend": 7000
     },
@@ -427,7 +418,7 @@
       "name": "本田技研工業② (7267)",
       "category": "stocks",
       "shares": 100,
-      "value": 149650,
+      "value": 178300,
       "cost": 164615,
       "annualDividend": 7000
     },
@@ -436,25 +427,16 @@
       "name": "FPパートナー (7388)",
       "category": "stocks",
       "shares": 100,
-      "value": 202400,
+      "value": 206400,
       "cost": 238100,
       "annualDividend": 9400
-    },
-    {
-      "account": "楽天証券（国内）",
-      "name": "ワタミ (7522)",
-      "category": "stocks",
-      "shares": 100,
-      "value": 92200,
-      "cost": 97400,
-      "annualDividend": 1000
     },
     {
       "account": "楽天証券（国内）",
       "name": "タカラトミー (7867)",
       "category": "stocks",
       "shares": 100,
-      "value": 299900,
+      "value": 527700,
       "cost": 454000,
       "annualDividend": 7000
     },
@@ -463,7 +445,7 @@
       "name": "イオン (8267)",
       "category": "stocks",
       "shares": 300,
-      "value": 405300,
+      "value": 330300,
       "cost": 260274,
       "annualDividend": 4200
     },
@@ -472,7 +454,7 @@
       "name": "セブン銀行 (8410)",
       "category": "stocks",
       "shares": 400,
-      "value": 110320,
+      "value": 132440,
       "cost": 122400,
       "annualDividend": 4400
     },
@@ -481,7 +463,7 @@
       "name": "SBIホールディングス (8473)",
       "category": "stocks",
       "shares": 200,
-      "value": 577000,
+      "value": 520700,
       "cost": 270000,
       "annualDividend": 19000
     },
@@ -499,25 +481,16 @@
       "name": "NTT① (9432)",
       "category": "stocks",
       "shares": 200,
-      "value": 29560,
+      "value": 35240,
       "cost": 31400,
       "annualDividend": 1080
-    },
-    {
-      "account": "楽天証券（国内）",
-      "name": "NTT②貸株 (9432)",
-      "category": "stocks",
-      "shares": 800,
-      "value": 118240,
-      "cost": 121152,
-      "annualDividend": 4320
     },
     {
       "account": "楽天証券（国内）",
       "name": "KDDI (9433)",
       "category": "stocks",
       "shares": 200,
-      "value": 541300,
+      "value": 575600,
       "cost": 460000,
       "annualDividend": 16800
     },
@@ -526,7 +499,7 @@
       "name": "ソフトバンク (9434)",
       "category": "stocks",
       "shares": 100,
-      "value": 21870,
+      "value": 24590,
       "cost": 21990,
       "annualDividend": 880
     },
@@ -535,7 +508,7 @@
       "name": "トラスコ中山 (9830)",
       "category": "stocks",
       "shares": 100,
-      "value": 218000,
+      "value": 241900,
       "cost": 216275,
       "annualDividend": 5850
     },
@@ -675,23 +648,6 @@
     },
     {
       "account": "SBI証券（特定）",
-      "name": "A-RIZAP G (2928)",
-      "category": "stocks",
-      "shares": 100,
-      "value": 20000,
-      "cost": 28000
-    },
-    {
-      "account": "SBI証券（特定）",
-      "name": "ヤマハ発動機 (7272)",
-      "category": "stocks",
-      "shares": 300,
-      "value": 384450,
-      "cost": 324000,
-      "annualDividend": 15000
-    },
-    {
-      "account": "SBI証券（特定）",
       "name": "Joshin (8173)",
       "category": "stocks",
       "shares": 1,
@@ -731,6 +687,14 @@
       "shares": 0,
       "value": 275000,
       "cost": 275000
+    },
+    {
+      "account": "楽天証券（国内）",
+      "name": "楽天グループ (4755)",
+      "category": "stocks",
+      "shares": 100,
+      "cost": 51999,
+      "value": 57830
     }
   ],
   "plans": [
