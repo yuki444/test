@@ -651,7 +651,7 @@
       "name": "Joshin (8173)",
       "category": "stocks",
       "shares": 1,
-      "value": 3165,
+      "value": 4230,
       "cost": 2319,
       "annualDividend": 100
     },
@@ -695,6 +695,30 @@
       "shares": 100,
       "cost": 51999,
       "value": 57830
+    },
+    {
+      "account": "SBI証券",
+      "name": "A－RIZAP G (2928)",
+      "category": "stocks",
+      "shares": 100,
+      "cost": 28000,
+      "value": 15200
+    },
+    {
+      "account": "SBI証券",
+      "name": "ヤマハ発動機 (7272)",
+      "category": "stocks",
+      "shares": 100,
+      "cost": 108000,
+      "value": 171950
+    },
+    {
+      "account": "SBI証券",
+      "name": "任天堂 (7974)",
+      "category": "stocks",
+      "shares": 20,
+      "cost": 165300,
+      "value": 180000
     }
   ],
   "plans": [
