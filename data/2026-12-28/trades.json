@@ -1,0 +1,26 @@
+[
+  {
+    "id": "143ab4d4-408c-4cc7-a997-5be3e81e288b",
+    "code": "4568",
+    "name": "第一三共",
+    "type": "sell",
+    "shares": 111,
+    "price": 3047.0,
+    "date": "2026-12-28",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": 19425.0,
+    "pnlPct": 6.09
+  },
+  {
+    "id": "eb5c2908-9ed9-4c54-b6ed-5ebc483c07a9",
+    "code": "4568",
+    "name": "第一三共",
+    "type": "buy",
+    "shares": 111,
+    "price": 3047.0,
+    "date": "2026-12-28",
+    "reason": "スコア173.9pt でTOP10入り、均等配分340,616円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  }
+]
