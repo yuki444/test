@@ -1,0 +1,167 @@
+{
+  "cash": 1144.799999999581,
+  "positions": [
+    {
+      "id": "9787abdf-2fd9-4014-9149-82f00d710c56",
+      "code": "5108",
+      "name": "ブリヂストン",
+      "shares": 122,
+      "buyPrice": 4358.0,
+      "buyDate": "2026-12-08",
+      "currentPrice": 4322.0,
+      "peakPrice": 4421.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "a8a81da1-4cb2-4da9-ad2c-28fed35cc2b3",
+      "code": "3382",
+      "name": "セブン&アイ・ホールディングス",
+      "shares": 241,
+      "buyPrice": 2200.0,
+      "buyDate": "2026-12-08",
+      "currentPrice": 2276.5,
+      "peakPrice": 2276.5,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "bdaa4acf-f8c7-48e5-ac32-48f916e09552",
+      "code": "9432",
+      "name": "日本電信電話",
+      "shares": 2840,
+      "buyPrice": 173.3,
+      "buyDate": "2026-12-16",
+      "currentPrice": 182.0,
+      "peakPrice": 182.5,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "09d024aa-4025-4580-ae05-9d3661c132ea",
+      "code": "6954",
+      "name": "ファナック",
+      "shares": 88,
+      "buyPrice": 5575.0,
+      "buyDate": "2026-12-16",
+      "currentPrice": 6312.0,
+      "peakPrice": 6312.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "7f621605-0289-4d00-9a78-7c433b73c1d5",
+      "code": "4901",
+      "name": "富士フイルムホールディングス",
+      "shares": 87,
+      "buyPrice": 4207.0,
+      "buyDate": "2026-12-22",
+      "currentPrice": 4281.0,
+      "peakPrice": 4281.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "4b93b789-da8a-412e-ad61-bf569bf6e4f8",
+      "code": "6902",
+      "name": "デンソー",
+      "shares": 182,
+      "buyPrice": 2020.5,
+      "buyDate": "2026-12-22",
+      "currentPrice": 2076.0,
+      "peakPrice": 2083.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "906eca21-b42d-45d3-a304-793fbb2a1c05",
+      "code": "4568",
+      "name": "第一三共",
+      "shares": 111,
+      "buyPrice": 3047.0,
+      "buyDate": "2026-12-28",
+      "currentPrice": 3013.0,
+      "peakPrice": 3047.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "216ac709-6ccd-4bae-abc7-03427f0ff762",
+      "code": "7267",
+      "name": "本田技研工業",
+      "shares": 298,
+      "buyPrice": 1889.0,
+      "buyDate": "2026-12-29",
+      "currentPrice": 1889.0,
+      "peakPrice": 1889.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "b42483c1-a82b-4446-a1ac-8a5b6c171aea",
+      "code": "7203",
+      "name": "トヨタ自動車",
+      "shares": 158,
+      "buyPrice": 3562.0,
+      "buyDate": "2026-12-29",
+      "currentPrice": 3562.0,
+      "peakPrice": 3562.0,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    },
+    {
+      "id": "70093875-09a4-414e-9c7c-f722576af241",
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "shares": 959,
+      "buyPrice": 586.7,
+      "buyDate": "2026-12-29",
+      "currentPrice": 586.7,
+      "peakPrice": 586.7,
+      "sellRules": {
+        "stopLoss": 8,
+        "takeProfit": 25,
+        "trailingStop": null,
+        "daysToHold": 30
+      }
+    }
+  ],
+  "date": "2026-12-29",
+  "totalValue": 4922487.0
+}

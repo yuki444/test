@@ -1,0 +1,74 @@
+[
+  {
+    "id": "d196f236-0fa3-4e0e-8e40-b4ebf83901c7",
+    "code": "4502",
+    "name": "武田薬品工業",
+    "type": "sell",
+    "shares": 75,
+    "price": 6993.0,
+    "date": "2026-12-29",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": -26100.0,
+    "pnlPct": -4.74
+  },
+  {
+    "id": "a00b4ee0-d9f4-46cc-9e0f-8f7c3a0d4c06",
+    "code": "7203",
+    "name": "トヨタ自動車",
+    "type": "sell",
+    "shares": 162,
+    "price": 3562.0,
+    "date": "2026-12-29",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": 28836.0,
+    "pnlPct": 5.26
+  },
+  {
+    "id": "dd7685e0-71f5-4932-b3f1-c2d079993fd5",
+    "code": "7267",
+    "name": "本田技研工業",
+    "type": "sell",
+    "shares": 310,
+    "price": 1889.0,
+    "date": "2026-12-29",
+    "reason": "保有期間満了: 30日保有（設定 30日）",
+    "pnl": 35030.0,
+    "pnlPct": 6.36
+  },
+  {
+    "id": "f80b73b8-c3e2-4b97-bb27-b883bf7653d1",
+    "code": "7267",
+    "name": "本田技研工業",
+    "type": "buy",
+    "shares": 298,
+    "price": 1889.0,
+    "date": "2026-12-29",
+    "reason": "スコア192.2pt でTOP10入り、均等配分563,169円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  },
+  {
+    "id": "0d813a67-610f-4392-9d9b-ecca4ca9c22e",
+    "code": "7203",
+    "name": "トヨタ自動車",
+    "type": "buy",
+    "shares": 158,
+    "price": 3562.0,
+    "date": "2026-12-29",
+    "reason": "スコア186.4pt でTOP10入り、均等配分563,169円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  },
+  {
+    "id": "806b77b4-4018-4ced-86b3-7d2590d5a201",
+    "code": "8766",
+    "name": "東京海上ホールディングス",
+    "type": "buy",
+    "shares": 959,
+    "price": 586.7,
+    "date": "2026-12-29",
+    "reason": "スコア163.4pt でTOP10入り、均等配分563,169円枠で買付",
+    "pnl": null,
+    "pnlPct": null
+  }
+]
